@@ -358,7 +358,7 @@ function viewStorage() {
     td1.innerHTML = "<input name='chkbox1' type='checkbox'>";
     td2.innerHTML = w_key;
     td3.innerHTML = localStorage.getItem(w_key);
-    td4.innerHTML = '<img src="../img/trash_icon.png" class="trash">';
+    td4.innerHTML = '<img src="./img/trash_icon.png" class="trash">';
   }
 
   $("#table1").tablesorter({
