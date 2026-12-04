@@ -2,9 +2,9 @@
 
 let currentAudio = null;
 
-let error_sound = new Audio("../sound/error.mp3");
-let success_sound = new Audio("../sound/success.mp3");
-let confirm_sound = new Audio("../sound/confirm.mp3");
+let error_sound = new Audio("./sound/error.mp3");
+let success_sound = new Audio("./sound/success.mp3");
+let confirm_sound = new Audio("./sound/confirm.mp3");
 
 function soundControl(w_sound) {
   if (currentAudio) {
