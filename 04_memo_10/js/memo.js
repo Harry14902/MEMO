@@ -130,8 +130,9 @@ function delLocalStorage() {
     const chkbox1 = document.getElementsByName("chkbox1");
     const w_cnt = selectCheckBox("del");
 
-    soundControl(confirm_sound);
+    
     if (w_cnt >= 1) {
+      soundControl(confirm_sound);
       Swal.fire({
         title: "Memo app",
         text:
