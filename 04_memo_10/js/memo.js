@@ -40,8 +40,9 @@ function saveLocalStorage() {
     const key = document.getElementById("textKey").value;
     const value = document.getElementById("textMemo").value;
 
-    soundControl(error_sound);
+    
     if (key == "" || value == "") {
+      soundControl(error_sound);
       Swal.fire({
         title: "Memo app",
         html: "Key, Memoはいずれも必須です",
